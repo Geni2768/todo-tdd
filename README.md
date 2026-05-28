@@ -4,8 +4,10 @@
 
 Nama: MARIA GENI ANITA MARE
 NIM: 202359201025
+## Hak Cipta
 
----
+Kode sumber aplikasi ini dibuat oleh MARIA GENI ANITA MARE pada 2026 untuk mengerjakan soal UTS Pemrograman Web II.
+
 
 ## Deskripsi Aplikasi
 
@@ -19,7 +21,7 @@ Fitur aplikasi:
 - Filter tugas selesai berdasarkan tanggal
 - Laporan deadline tugas
 
----
+
 
 ## Teknologi
 
@@ -28,7 +30,6 @@ Fitur aplikasi:
 - PHP
 - Blade
 
----
 
 ## Cara Menjalankan
 
